@@ -27,7 +27,7 @@ I am supervised by Professor Junxian He at the HKUST NLP Group; Professor He als
 
 ## Publications
 
-Also available on the [Publications](/publications/) page.
+Also available on the [Publications]({{ site.baseurl }}/publications/) page.
 
 ### First-author publications
 
